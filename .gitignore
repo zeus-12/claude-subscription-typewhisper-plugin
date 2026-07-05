@@ -1,0 +1,5 @@
+sdk/.build/
+*.bundle
+ClaudePlugin
+default.profraw
+probe/
